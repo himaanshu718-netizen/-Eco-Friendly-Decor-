@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Pinterest Verification -->
+    <meta name="p:domain_verify" content="bed8bd98845961dd6c91add08058d255"/>
+    <meta name="pinterest-site-verification" content="bed8bd98845961dd6c91add08058d255"/>
+
+    <title>My Pinterest Style Site</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #e60023;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .grid {
+            column-count: 4;
+            column-gap: 15px;
+            padding: 15px;
+        }
+
+        .card {
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            break-inside: avoid;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .card p {
+            padding: 10px;
+        }
+
+        @media (max-width: 900px) {
+            .grid { column-count: 2; }
+        }
+
+        @media (max-width: 500px) {
+            .grid { column-count: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>My Pinterest Clone</header>
+
+<div class="grid">
+    <div class="card">
+        <img src="https://picsum.photos/300/400">
+        <p>Beautiful Idea #1</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/500">
+        <p>Creative Design #2</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/350">
+        <p>Home Decor #3</p>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/300/450">
+        <p>DIY Project #4</p>
+    </div>
+</div>
+
+</body>
+</html>
